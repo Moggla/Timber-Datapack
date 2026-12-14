@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "label": "latest Minecraft",
-  "message": "26.3, already covered",
-  "color": "brightgreen",
+  "message": "26.4, tools not ready",
+  "color": "orange",
   "cacheSeconds": 3600,
-  "checked": "2026-12-07T17:57Z"
+  "checked": "2026-12-14T23:58Z"
 }
